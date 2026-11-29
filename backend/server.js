@@ -17,7 +17,7 @@ const app = express();
 
 // Middleware
 const allowedOrigins = [
-  "http://localhost:5173",
+  "https://shortlink-backend-1bog.onrender.com",
   process.env.FRONTEND_URL
 ].filter(Boolean);
 
