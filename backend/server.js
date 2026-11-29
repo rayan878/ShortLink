@@ -106,12 +106,10 @@ app.get("/", (req, res) => {
 });
 
 // Start server
-const startServer = async () => {
-    await connectDB();
+const PORT = process.env.PORT || 5000;
 
-    app.listen(process.env.PORT || 5000, () => {
-        console.log(`Server running on port ${process.env.PORT || 5000}`);
-    });
-};
+app.listen(PORT, "0.0.0.0", () => {
+  console.log(`Server running on port ${PORT}`);
+});
 
 startServer();
