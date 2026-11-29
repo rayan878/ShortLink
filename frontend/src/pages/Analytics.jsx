@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import { useAuth } from "../context/AuthContext";
 
-const API = "http://localhost:5000";
+const API = "https://shortlink-backend-1bog.onrender.com";
 
 function Analytics() {
   const { token } = useAuth();

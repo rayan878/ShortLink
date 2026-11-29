@@ -116,7 +116,7 @@ router.post("/shorten", auth, async (req, res) => {
 
             originalUrl: newLink.originalUrl,
 
-            shortUrl: `http://localhost:5000/${newLink.shortCode}`,
+            shortUrl: `https://shortlink-backend-1bog.onrender.com/${newLink.shortCode}`,
 
             shortCode: newLink.shortCode,
 
